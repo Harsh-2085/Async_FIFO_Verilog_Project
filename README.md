@@ -75,6 +75,12 @@ Test scenarios included:
 - Simultaneous read/write activity
 
 The exercised data-checking tests passed in simulation.
+### Data Transfer and Empty Flag
+
+![Async FIFO Data Transfer](async_fifo_data_transfer_and_empty_flag.png)
+### Complete Simulation Waveform
+
+![Async FIFO Waveform](async_fifo_waveform.png)
 
 ## Learning Outcomes
 
